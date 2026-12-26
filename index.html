@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mr Blank — Ethical Hacker & Security Researcher</title>
+  <meta name="description" content="Portfolio of an ethical hacker: penetration testing, web & network security, vulnerability research and CTF write-ups." />
+  <meta name="theme-color" content="#0b0d0c" />
+  <meta property="og:title" content="Mr Blank — Ethical Hacker" />
+  <meta property="og:description" content="Penetration testing, vulnerability research and secure-by-design consulting." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Home"><span class="prompt">&gt;_</span> mrblank</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" class="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact" class="btn btn-sm">Hire me</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Ethical Hacker · Security Researcher</p>
+          <h1>I break things<br />so <span class="accent">attackers can't.</span></h1>
+          <p class="lead">Penetration tester focused on web applications, networks and cloud. I find vulnerabilities before the bad guys do — and help teams fix them.</p>
+          <div class="cta">
+            <a href="#contact" class="btn" id="cta-contact">Get in touch</a>
+            <a href="#work" class="btn btn-ghost" id="cta-work">View my work</a>
+          </div>
+          <div class="terminal" aria-label="Terminal intro">
+            <div class="term-bar"><i></i><i></i><i></i><span>root@kali:~</span></div>
+            <pre id="typed" class="term-body" aria-live="off"></pre>
+          </div>
+        </div>
+        <figure class="portrait">
+          <img src="assets/profile.jpg" alt="Portrait of the ethical hacker" width="640" height="640" />
+          <figcaption><span class="dot"></span> Available for engagements</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="container stats-row">
+        <div><b data-count="120">0</b><span>Vulnerabilities reported</span></div>
+        <div><b data-count="35">0</b><span>Pentests completed</span></div>
+        <div><b data-count="18">0</b><span>CTF top-10 finishes</span></div>
+        <div><b data-count="5">0</b><span>Years of experience</span></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">01 / About</p>
+          <h2>Curious by nature, <br />ethical by principle.</h2>
+        </div>
+        <div class="prose">
+          <p>I'm a cybersecurity enthusiast and ethical hacker who thinks like an attacker to defend like a pro. From reconnaissance to reporting, I run structured assessments that uncover real, exploitable risk — not just scanner noise.</p>
+          <p>I follow responsible disclosure, work under signed scope agreements, and write reports that developers and executives can both act on.</p>
+          <ul class="ticks">
+            <li>OWASP Top 10 &amp; API security testing</li>
+            <li>Network, Wi-Fi and Active Directory assessments</li>
+            <li>Responsible disclosure &amp; bug bounty hunting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <p class="eyebrow">02 / Skills</p>
+        <h2>Toolkit &amp; expertise</h2>
+        <div class="skills">
+          <div class="skill"><div class="skill-h"><span>Web App Pentesting</span><em>90%</em></div><div class="bar"><i style="--w:90%"></i></div></div>
+          <div class="skill"><div class="skill-h"><span>Network Security</span><em>85%</em></div><div class="bar"><i style="--w:85%"></i></div></div>
+          <div class="skill"><div class="skill-h"><span>Linux &amp; Scripting (Bash/Python)</span><em>88%</em></div><div class="bar"><i style="--w:88%"></i></div></div>
+          <div class="skill"><div class="skill-h"><span>Reverse Engineering</span><em>70%</em></div><div class="bar"><i style="--w:70%"></i></div></div>
+          <div class="skill"><div class="skill-h"><span>OSINT &amp; Recon</span><em>92%</em></div><div class="bar"><i style="--w:92%"></i></div></div>
+          <div class="skill"><div class="skill-h"><span>Cloud Security</span><em>72%</em></div><div class="bar"><i style="--w:72%"></i></div></div>
+        </div>
+        <ul class="chips" aria-label="Tools">
+          <li>Burp Suite</li><li>Nmap</li><li>Metasploit</li><li>Wireshark</li><li>Nessus</li>
+          <li>SQLmap</li><li>Hydra</li><li>John</li><li>Ghidra</li><li>BloodHound</li><li>Kali Linux</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">03 / Services</p>
+        <h2>How I can help</h2>
+        <div class="cards">
+          <article class="card"><span class="num">01</span><h3>Web Application Pentest</h3><p>Manual and automated testing against OWASP Top 10: injection, auth flaws, broken access control and more.</p></article>
+          <article class="card"><span class="num">02</span><h3>Network Assessment</h3><p>Internal and external infrastructure testing, firewall review and Active Directory attack-path analysis.</p></article>
+          <article class="card"><span class="num">03</span><h3>Vulnerability Assessment</h3><p>Prioritised findings with CVSS scoring, proof-of-concept and clear remediation guidance.</p></article>
+          <article class="card"><span class="num">04</span><h3>Security Awareness</h3><p>Phishing simulations and practical training that turn your team into the first line of defence.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section alt" id="work">
+      <div class="container">
+        <p class="eyebrow">04 / Work</p>
+        <h2>Selected research &amp; write-ups</h2>
+        <div class="work">
+          <a class="item" href="#contact"><span class="tag">Web</span><h3>Auth bypass via JWT algorithm confusion</h3><p>Responsible disclosure of a critical authentication flaw in a SaaS platform.</p><span class="go">Read write-up →</span></a>
+          <a class="item" href="#contact"><span class="tag">CTF</span><h3>HackTheBox: Active Directory chain</h3><p>Kerberoasting to domain admin, with full walkthrough and mitigations.</p><span class="go">Read write-up →</span></a>
+          <a class="item" href="#contact"><span class="tag">Tool</span><h3>Recon automation toolkit</h3><p>Python tool that chains subdomain enumeration, port scans and screenshots.</p><span class="go">View on GitHub →</span></a>
+        </div>
+        <p class="note">Sample entries — replace with your real projects in <code>index.html</code>.</p>
+      </div>
+    </section>
+
+    <!-- CERTS -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">05 / Credentials</p>
+        <h2>Certifications</h2>
+        <ul class="chips big">
+          <li>CEH</li><li>CompTIA Security+</li><li>eJPT</li><li>OSCP (in progress)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">06 / Contact</p>
+          <h2>Let's secure<br />your systems.</h2>
+          <p class="lead">Need a pentest, a security review, or just want to talk? Send a message.</p>
+          <ul class="links">
+            <li><a href="mailto:you@example.com">you@example.com</a></li>
+            <li><a href="https://github.com/mrblank199" target="_blank" rel="noopener">github.com/mrblank199</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="#" target="_blank" rel="noopener">HackTheBox</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="form" action="mailto:you@example.com" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@company.com" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          <button class="btn" type="submit" id="send-btn">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> Mr Blank. All testing is authorised &amp; ethical.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
